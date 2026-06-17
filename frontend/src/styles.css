@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+}
+
+.container {
+  text-align: center;
+  margin-top: 150px;
+}
+
+.title {
+  font-size: 60px;
+  color: #fffec4;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 24px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.job-button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.job-button:hover {
+  background-color: #1d4ed8;
+}
+
+.navbar {
+  background-color: #2563eb;
+  color: white;
+  padding: 20px;
+  font-size: 24px;
+}
+
+.job-card {
+  background-color: white;
+  width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(52, 0, 0, 0.1);
+}
+
+.job-card h2 {
+  color: #2563eb;
+}
+
+.job-card button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.job-card button:hover {
+  background-color: #1d4ed8;
+}
+
+.search-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.search-container input {
+  width: 350px;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.job-list {
+  margin-top: 40px;
+  padding-bottom: 50px;
+}
+
+.no-jobs {
+  text-align: center;
+  margin-top: 50px;
+  color: #777;
+}
+
+.form-container {
+  width: 400px;
+  margin: 50px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-container input {
+  margin-bottom: 15px;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.form-container button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background-color: #1d4ed8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
